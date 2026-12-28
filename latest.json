@@ -1,7 +1,7 @@
 {
-  "version": "1.6.1",
-  "build": "1.6.1.21",
-  "ipaUrl": "https://raw.githubusercontent.com/skeletorflet/agenda-updates/main/releases/Agenda-1.6.1-unsigned.ipa",
-  "sha256": "7697546c705c87828f98e98dc4b75fd12ba40aa81af915bebebec3b7623d5fb5",
-  "publishedAt": "2026-12-28T01:17:16Z"
+  "version": "1.6.2",
+  "build": "1.6.2.22",
+  "ipaUrl": "https://raw.githubusercontent.com/skeletorflet/agenda-updates/main/releases/Agenda-1.6.2-unsigned.ipa",
+  "sha256": "dd19794725fd3521d0b76312a85a17386178c59c4bce9fa9e694c74ad122e2bf",
+  "publishedAt": "2026-12-28T01:33:22Z"
 }
